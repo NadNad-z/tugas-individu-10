@@ -77,13 +77,13 @@ iot_device.py (Python)  <-->  Mosquitto (MQTT)  <-->  Node-RED Dashboard
 
 Gauge suhu, switch relay, slider PWM, serta status relay dan nilai PWM.
 
-![Dashboard](screenshots/1-dashboard.png)
+![Dashboard]("C:\tugas-individu-10\screenshots\1.png")
 
 ### Terminal Python saat dikontrol dari dashboard
 
 Data suhu terkirim tiap 3 detik, perintah relay dan PWM dari dashboard diterima perangkat.
 
-![Terminal Python](screenshots/2-terminal-python.png)
+![Terminal Python]("C:\tugas-individu-10\screenshots\2.png")
 
 ### Pengujian tanpa dashboard
 
@@ -101,19 +101,19 @@ mosquitto_sub -h localhost -t "iot/2410020111/#" -v
 
 ### Kontrol relay (GPIO 26)
 
-![Relay](screenshots/4-relay.png)
+![Relay]("C:\tugas-individu-10\screenshots\4.png")
 
 ### Kontrol PWM (GPIO 2)
 
 Nilai 128 menghasilkan 50%, 255 menghasilkan 100%, dan 0 menghasilkan 0%.
 
-![PWM](screenshots/5-pwm.png)
+![PWM]("C:\tugas-individu-10\screenshots\5.png")
 
 ### Validasi input tidak valid
 
 Perintah relay `BLAH` dan nilai PWM `300` ditolak oleh perangkat.
 
-![Input tidak valid](screenshots/6-input-tidak-valid.png)
+![Input tidak valid]("C:\tugas-individu-10\screenshots\6.png")
 
 ## Ringkasan Pengujian
 
