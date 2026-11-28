@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Nama | (isi nama) |
+| Nama | Yulia Nada Zahrah |
 | NIM | 2410020111 |
 
 ## Deskripsi
