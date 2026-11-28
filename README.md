@@ -101,7 +101,7 @@ mosquitto_sub -h localhost -t "iot/2410020111/#" -v
 
 ### Kontrol relay (GPIO 26)
 
-![Relay]("C:\tugas-individu-10\screenshots\4.png")
+![Relay](C:\tugas-individu-10\screenshots\4.png)
 
 ### Kontrol PWM (GPIO 2)
 
